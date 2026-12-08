@@ -1,6 +1,6 @@
 # Reflectors — Event Booking & Interactive Slot System
 
-A full-stack web application for **Reflectors**, built with a bold **Black & Red** visual theme, real-time interactable time slots, tiered event packages, SQLite persistence, and an automated `pytest` suite aligned with **CSE-453 (Software Testing & Quality Assurance)**.
+A full-stack web application for **Reflectors**, built with a bold **Black & Red** visual theme, real-time interactable time slots, tiered event packages, SQLite persistence, and an automated `pytest` suite aligned with **CSE-469 (Software Testing & Quality Assurance)**.
 
 ## Packages & Pricing
 
